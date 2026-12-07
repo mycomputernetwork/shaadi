@@ -10,7 +10,7 @@ append :linked_dirs, "log", "tmp/pids", "tmp/cache", "tmp/sockets", "db_data"
 
 set :mise_ruby_version, "3.4.10"
 set :default_env, {
-  "PATH" => "$HOME/.local/bin:$HOME/.local/share/mise/shims:$PATH",
+  "PATH" => "/Users/prabhanshu/.local/share/mise/installs/ruby/3.4.10/bin:$HOME/.local/bin:$PATH",
   "RAILS_ENV" => "production",
   "SHAADI_DB_PATH" => "/Users/prabhanshu/services/shaadi/shared/db_data",
   "RAILS_LOG_TO_STDOUT" => "true",

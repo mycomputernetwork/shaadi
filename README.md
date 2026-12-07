@@ -1,6 +1,6 @@
 # Shaadi
 
-Rails 8 + SQLite on dabba. The app currently has a placeholder home page; no guest data or editing UI yet. Pangolin SSO protects the public resource; `/up` is unauthenticated for health checks. This is not integrated with the fleet's auth service.
+Rails 8 + SQLite on dabba. The app currently has a placeholder home page; no guest data or editing UI yet. The placeholder page is public behind Pangolin; `/up` is unauthenticated for health checks. **Do not add guest records or editing routes until sign-in is configured** (fleet auth or Pangolin access controls).
 
 ```bash
 mise install

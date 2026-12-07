@@ -22,6 +22,6 @@ set :bundle_path, -> { shared_path.join("vendor/bundle") }
 set :bundle_flags, "--deployment --quiet"
 set :bundle_without, %w[development test].join(" ")
 
-SSHKit.config.command_map[:bundle] = "~/.local/bin/mise exec -- bundle"
-SSHKit.config.command_map[:rake] = "~/.local/bin/mise exec -- bundle exec rake"
-SSHKit.config.command_map[:rails] = "~/.local/bin/mise exec -- bundle exec rails"
+SSHKit.config.command_map[:bundle] = "~/.local/bin/mise exec ruby@3.4.10 -- bundle"
+SSHKit.config.command_map[:rake] = "~/.local/bin/mise exec ruby@3.4.10 -- bundle exec rake"
+SSHKit.config.command_map[:rails] = "~/.local/bin/mise exec ruby@3.4.10 -- bundle exec rails"

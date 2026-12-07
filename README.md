@@ -1,6 +1,6 @@
 # Shaadi
 
-Rails 8 + SQLite on dabba. The app currently has a placeholder home page; no guest data or editing UI yet. The placeholder page is public behind Pangolin; `/up` is unauthenticated for health checks. **Do not add guest records or editing routes until sign-in is configured** (fleet auth or Pangolin access controls).
+Rails 8 + SQLite on dabba. The app currently has a placeholder home page; no guest data or editing UI yet. Pangolin requires a PIN for the homepage; an exact-path rule leaves `/up` open for health checks. The PIN is managed in the fleet's encrypted Tofu stack, not in this app. A shared PIN is not individual user authentication; decide on per-user access before adding guest data.
 
 ```bash
 mise install
